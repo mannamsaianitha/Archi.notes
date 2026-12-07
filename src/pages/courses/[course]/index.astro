@@ -22,6 +22,7 @@ const { course } = Astro.props;
           {course.chapters.filter((c) => s.chapters.includes(c.number)).map((c) => (
             <div class="chapter">
               <h3><span class="num">{String(c.number).padStart(2, '0')}</span>{c.title}</h3>
+              {c.summary && <p style="margin:4px 0 0;font-size:14px;color:var(--muted)">{c.summary}</p>}
               <ul>
                 {c.lessons.map((l) => (l.published ? <li><a href={l.url}>{l.title}</a></li> : <li class="soon">{l.title}</li>))}
               </ul>

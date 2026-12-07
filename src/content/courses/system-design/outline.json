@@ -1,73 +1,105 @@
 [
  {
   "number": 1,
-  "title": "Introduction",
-  "slug": "introduction",
+  "title": "Start Here: Thinking in Systems",
+  "slug": "start-here-thinking-in-systems",
+  "summary": "What system design is, and a repeatable method for tackling any design.",
   "lessons": [
    {
     "slug": "introduction-to-modern-system-design",
     "title": "Introduction to Modern System Design"
    },
    {
-    "slug": "why-every-developer-should-learn-system-design",
-    "title": "Why Every Developer Should Learn System Design"
+    "slug": "requirements-functional-and-non-functional",
+    "title": "Requirements: Functional and Non-Functional"
    },
    {
-    "slug": "course-structure-for-modern-system-design",
-    "title": "Course Structure for Modern System Design"
+    "slug": "a-repeatable-framework-for-any-design",
+    "title": "A Repeatable Framework for Any Design"
+   },
+   {
+    "slug": "how-to-use-these-notes",
+    "title": "How to Use These Notes"
    }
   ]
  },
  {
   "number": 2,
-  "title": "System Design Interviews",
-  "slug": "system-design-interviews",
+  "title": "Networking Essentials",
+  "slug": "networking-essentials",
+  "summary": "How machines actually talk, so you can choose protocols with reasons.",
   "lessons": [
    {
-    "slug": "system-design-interview-guide",
-    "title": "Guide to prepare for a System Design interview in 2027"
+    "slug": "how-data-travels-ip-and-the-network-stack",
+    "title": "How Data Travels: IP and the Network Stack"
    },
    {
-    "slug": "system-design-interview-trap-why-engineers-fail-and-succeed",
-    "title": "System Design Interview Trap: Why Engineers Fail and Succeed"
+    "slug": "tcp-vs-udp",
+    "title": "TCP vs UDP"
    },
    {
-    "slug": "how-ai-reshaped-system-design-and-interviews",
-    "title": "How AI Reshaped System Design and Interviews"
+    "slug": "http-from-1-1-to-3",
+    "title": "HTTP from 1.1 to 3"
    },
    {
-    "slug": "how-roles-and-tools-reshaped-the-system-design-interview",
-    "title": "How Roles and Tools Reshaped the System Design Interview"
+    "slug": "tls-and-the-https-handshake",
+    "title": "TLS and the HTTPS Handshake"
+   },
+   {
+    "slug": "rest-apis",
+    "title": "REST APIs"
+   },
+   {
+    "slug": "rpc-and-grpc",
+    "title": "RPC and gRPC"
+   },
+   {
+    "slug": "graphql",
+    "title": "GraphQL"
+   },
+   {
+    "slug": "real-time-communication-polling-sse-and-websockets",
+    "title": "Real-Time Communication: Polling, SSE and WebSockets"
+   },
+   {
+    "slug": "api-design-pagination-versioning-and-idempotency-keys",
+    "title": "API Design: Pagination, Versioning and Idempotency Keys"
    }
   ]
  },
  {
   "number": 3,
-  "title": "Preliminary System Design Concepts",
-  "slug": "preliminary-system-design-concepts",
+  "title": "Scalability and Performance",
+  "slug": "scalability-and-performance",
+  "summary": "Measuring speed and growth honestly, and finding the real bottleneck.",
   "lessons": [
    {
-    "slug": "abstractions-in-system-design",
-    "title": "Abstractions in System Design"
+    "slug": "latency-throughput-and-percentiles",
+    "title": "Latency, Throughput and Percentiles"
    },
    {
-    "slug": "network-abstractions-remote-procedure-calls",
-    "title": "Network Abstractions: Remote Procedure Calls"
+    "slug": "scalability",
+    "title": "Scalability"
    },
    {
-    "slug": "spectrum-of-consistency-models",
-    "title": "Spectrum of Consistency Models"
+    "slug": "vertical-vs-horizontal-scaling",
+    "title": "Vertical vs Horizontal Scaling"
    },
    {
-    "slug": "the-spectrum-of-failure-models",
-    "title": "The Spectrum of Failure Models"
+    "slug": "finding-the-bottleneck",
+    "title": "Finding the Bottleneck"
+   },
+   {
+    "slug": "tail-latency-and-why-p99-matters",
+    "title": "Tail Latency and Why p99 Matters"
    }
   ]
  },
  {
   "number": 4,
-  "title": "Non-Functional System Characteristics",
-  "slug": "non-functional-system-characteristics",
+  "title": "Reliability and Availability",
+  "slug": "reliability-and-availability",
+  "summary": "Designing so that failure is expected, contained and recoverable.",
   "lessons": [
    {
     "slug": "availability",
@@ -78,53 +110,324 @@
     "title": "Reliability"
    },
    {
-    "slug": "scalability",
-    "title": "Scalability"
+    "slug": "fault-tolerance",
+    "title": "Fault Tolerance"
    },
    {
     "slug": "maintainability",
     "title": "Maintainability"
    },
    {
-    "slug": "fault-tolerance",
-    "title": "Fault Tolerance"
+    "slug": "the-spectrum-of-failure-models",
+    "title": "The Spectrum of Failure Models"
    },
    {
-    "slug": "non-functional-requirements-for-system-design-interviews",
-    "title": "Non-Functional Requirements for System Design Interviews"
+    "slug": "redundancy-and-failover",
+    "title": "Redundancy and Failover"
+   },
+   {
+    "slug": "slis-slos-slas-and-error-budgets",
+    "title": "SLIs, SLOs, SLAs and Error Budgets"
    }
   ]
  },
  {
   "number": 5,
-  "title": "Back-of-the-Envelope Calculations",
-  "slug": "back-of-the-envelope-calculations",
+  "title": "Consistency, Time and CAP",
+  "slug": "consistency-time-and-cap",
+  "summary": "What \"correct\" means when data lives on many machines.",
   "lessons": [
    {
-    "slug": "put-back-of-the-envelope-numbers-in-perspective",
-    "title": "Put Back-of-the-Envelope Numbers in Perspective"
+    "slug": "the-spectrum-of-consistency-models",
+    "title": "The Spectrum of Consistency Models"
    },
    {
-    "slug": "examples-of-resource-estimation",
-    "title": "Examples of Resource Estimation"
+    "slug": "the-cap-theorem",
+    "title": "The CAP Theorem"
+   },
+   {
+    "slug": "pacelc-the-trade-off-even-without-partitions",
+    "title": "PACELC: The Trade-off Even Without Partitions"
+   },
+   {
+    "slug": "eventual-consistency-and-crdts",
+    "title": "Eventual Consistency and CRDTs"
+   },
+   {
+    "slug": "time-clocks-and-ordering-of-events",
+    "title": "Time, Clocks and Ordering of Events"
+   },
+   {
+    "slug": "idempotency-and-the-exactly-once-myth",
+    "title": "Idempotency and the Exactly-Once Myth"
    }
   ]
  },
  {
   "number": 6,
-  "title": "Building Blocks",
-  "slug": "building-blocks",
+  "title": "Back-of-the-Envelope Estimation",
+  "slug": "back-of-the-envelope-estimation",
+  "summary": "Turn vague scale into numbers you can design against.",
   "lessons": [
    {
-    "slug": "introduction-to-building-blocks-for-modern-system-design",
-    "title": "Introduction to Building Blocks for Modern System Design"
+    "slug": "powers-of-two-and-latency-numbers",
+    "title": "Powers of Two and Latency Numbers"
+   },
+   {
+    "slug": "estimating-qps-storage-and-bandwidth",
+    "title": "Estimating QPS, Storage and Bandwidth"
+   },
+   {
+    "slug": "estimating-servers-and-cache-size",
+    "title": "Estimating Servers and Cache Size"
+   },
+   {
+    "slug": "worked-examples",
+    "title": "Worked Examples"
+   },
+   {
+    "slug": "common-estimation-mistakes",
+    "title": "Common Estimation Mistakes"
    }
   ]
  },
  {
   "number": 7,
+  "title": "Data Models and Choosing a Database",
+  "slug": "data-models-and-choosing-a-database",
+  "summary": "Relational, document, wide-column, graph, time-series and vector: when each fits.",
+  "lessons": [
+   {
+    "slug": "relational-databases",
+    "title": "Relational Databases"
+   },
+   {
+    "slug": "document-databases",
+    "title": "Document Databases"
+   },
+   {
+    "slug": "key-value-and-wide-column-stores",
+    "title": "Key-Value and Wide-Column Stores"
+   },
+   {
+    "slug": "graph-databases",
+    "title": "Graph Databases"
+   },
+   {
+    "slug": "time-series-databases",
+    "title": "Time-Series Databases"
+   },
+   {
+    "slug": "vector-databases",
+    "title": "Vector Databases"
+   },
+   {
+    "slug": "how-to-choose-a-database",
+    "title": "How to Choose a Database"
+   }
+  ]
+ },
+ {
+  "number": 8,
+  "title": "Storage Engines and Indexing",
+  "slug": "storage-engines-and-indexing",
+  "summary": "What happens on disk, and why reads and writes cost what they cost.",
+  "lessons": [
+   {
+    "slug": "b-trees",
+    "title": "B-Trees"
+   },
+   {
+    "slug": "lsm-trees-and-sstables",
+    "title": "LSM Trees and SSTables"
+   },
+   {
+    "slug": "indexes-and-query-plans",
+    "title": "Indexes and Query Plans"
+   },
+   {
+    "slug": "column-stores-and-olap",
+    "title": "Column Stores and OLAP"
+   },
+   {
+    "slug": "bloom-filters",
+    "title": "Bloom Filters"
+   }
+  ]
+ },
+ {
+  "number": 9,
+  "title": "Replication",
+  "slug": "replication",
+  "summary": "Keeping copies of data for availability and read scale.",
+  "lessons": [
+   {
+    "slug": "why-replicate",
+    "title": "Why Replicate"
+   },
+   {
+    "slug": "leader-follower-replication",
+    "title": "Leader–Follower Replication"
+   },
+   {
+    "slug": "multi-leader-replication",
+    "title": "Multi-Leader Replication"
+   },
+   {
+    "slug": "leaderless-replication-and-quorums",
+    "title": "Leaderless Replication and Quorums"
+   },
+   {
+    "slug": "replication-lag-and-its-anomalies",
+    "title": "Replication Lag and Its Anomalies"
+   },
+   {
+    "slug": "failover-and-split-brain",
+    "title": "Failover and Split Brain"
+   }
+  ]
+ },
+ {
+  "number": 10,
+  "title": "Partitioning and Sharding",
+  "slug": "partitioning-and-sharding",
+  "summary": "Splitting data across machines without creating hot spots.",
+  "lessons": [
+   {
+    "slug": "why-partition",
+    "title": "Why Partition"
+   },
+   {
+    "slug": "range-and-hash-partitioning",
+    "title": "Range and Hash Partitioning"
+   },
+   {
+    "slug": "consistent-hashing",
+    "title": "Consistent Hashing"
+   },
+   {
+    "slug": "hot-spots-and-rebalancing",
+    "title": "Hot Spots and Rebalancing"
+   },
+   {
+    "slug": "secondary-indexes-in-a-sharded-database",
+    "title": "Secondary Indexes in a Sharded Database"
+   },
+   {
+    "slug": "routing-requests-to-the-right-shard",
+    "title": "Routing Requests to the Right Shard"
+   }
+  ]
+ },
+ {
+  "number": 11,
+  "title": "Transactions",
+  "slug": "transactions",
+  "summary": "What ACID really promises, and what isolation levels really prevent.",
+  "lessons": [
+   {
+    "slug": "acid-honestly",
+    "title": "ACID, Honestly"
+   },
+   {
+    "slug": "isolation-levels",
+    "title": "Isolation Levels"
+   },
+   {
+    "slug": "mvcc-and-snapshot-isolation",
+    "title": "MVCC and Snapshot Isolation"
+   },
+   {
+    "slug": "locking-and-optimistic-concurrency",
+    "title": "Locking and Optimistic Concurrency"
+   },
+   {
+    "slug": "write-skew-and-phantoms",
+    "title": "Write Skew and Phantoms"
+   }
+  ]
+ },
+ {
+  "number": 12,
+  "title": "Consensus and Coordination",
+  "slug": "consensus-and-coordination",
+  "summary": "How machines agree on one answer even when some of them fail.",
+  "lessons": [
+   {
+    "slug": "why-consensus-is-hard",
+    "title": "Why Consensus Is Hard"
+   },
+   {
+    "slug": "leader-election",
+    "title": "Leader Election"
+   },
+   {
+    "slug": "raft-step-by-step",
+    "title": "Raft, Step by Step"
+   },
+   {
+    "slug": "paxos-intuition",
+    "title": "Paxos Intuition"
+   },
+   {
+    "slug": "zookeeper-and-etcd",
+    "title": "ZooKeeper and etcd"
+   },
+   {
+    "slug": "distributed-locks-and-fencing-tokens",
+    "title": "Distributed Locks and Fencing Tokens"
+   }
+  ]
+ },
+ {
+  "number": 13,
+  "title": "Distributed Transactions",
+  "slug": "distributed-transactions",
+  "summary": "Keeping several services and databases consistent without one big lock.",
+  "lessons": [
+   {
+    "slug": "two-phase-commit",
+    "title": "Two-Phase Commit"
+   },
+   {
+    "slug": "the-saga-pattern",
+    "title": "The Saga Pattern"
+   },
+   {
+    "slug": "the-transactional-outbox-and-change-data-capture",
+    "title": "The Transactional Outbox and Change Data Capture"
+   },
+   {
+    "slug": "exactly-once-processing-in-practice",
+    "title": "Exactly-Once Processing in Practice"
+   },
+   {
+    "slug": "idempotent-consumers",
+    "title": "Idempotent Consumers"
+   }
+  ]
+ },
+ {
+  "number": 14,
+  "title": "Introduction to Building Blocks",
+  "slug": "introduction-to-building-blocks",
+  "summary": "The toolbox, and how the blocks fit together.",
+  "lessons": [
+   {
+    "slug": "introduction-to-building-blocks-for-modern-system-design",
+    "title": "Introduction to Building Blocks for Modern System Design"
+   },
+   {
+    "slug": "how-the-blocks-fit-together",
+    "title": "How the Blocks Fit Together"
+   }
+  ]
+ },
+ {
+  "number": 15,
   "title": "Domain Name System",
   "slug": "domain-name-system",
+  "summary": "Turning names into addresses, and steering traffic with it.",
   "lessons": [
    {
     "slug": "introduction-to-domain-name-system-dns",
@@ -133,121 +436,306 @@
    {
     "slug": "how-the-domain-name-system-works",
     "title": "How the Domain Name System Works"
+   },
+   {
+    "slug": "dns-records-and-routing-policies",
+    "title": "DNS Records and Routing Policies"
+   },
+   {
+    "slug": "dns-at-scale",
+    "title": "DNS at Scale"
    }
   ]
  },
  {
-  "number": 8,
+  "number": 16,
   "title": "Load Balancers",
   "slug": "load-balancers",
+  "summary": "Spreading traffic across servers locally and globally.",
   "lessons": [
    {
     "slug": "introduction-to-load-balancers",
     "title": "Introduction to Load Balancers"
    },
    {
+    "slug": "load-balancing-algorithms",
+    "title": "Load-Balancing Algorithms"
+   },
+   {
+    "slug": "layer-4-vs-layer-7",
+    "title": "Layer 4 vs Layer 7"
+   },
+   {
     "slug": "global-and-local-load-balancing",
     "title": "Global and Local Load Balancing"
    },
    {
-    "slug": "advanced-details-of-load-balancers",
-    "title": "Advanced Details of Load Balancers"
+    "slug": "keeping-the-load-balancer-highly-available",
+    "title": "Keeping the Load Balancer Highly Available"
    }
   ]
  },
  {
-  "number": 9,
-  "title": "Databases",
-  "slug": "databases",
+  "number": 17,
+  "title": "Reverse Proxies and API Gateways",
+  "slug": "reverse-proxies-and-api-gateways",
+  "summary": "The front door of a system: routing, auth and protection at the edge.",
   "lessons": [
    {
-    "slug": "introduction-to-databases",
-    "title": "Introduction to Databases"
+    "slug": "forward-and-reverse-proxies",
+    "title": "Forward and Reverse Proxies"
    },
    {
-    "slug": "types-of-databases",
-    "title": "Types of Databases"
+    "slug": "the-api-gateway",
+    "title": "The API Gateway"
    },
    {
-    "slug": "data-replication",
-    "title": "Data Replication"
+    "slug": "authentication-and-throttling-at-the-edge",
+    "title": "Authentication and Throttling at the Edge"
    },
    {
-    "slug": "data-partitioning",
-    "title": "Data Partitioning"
-   },
-   {
-    "slug": "trade-offs-in-databases",
-    "title": "Trade-Offs in Databases"
+    "slug": "backend-for-frontend",
+    "title": "Backend-for-Frontend"
    }
   ]
  },
  {
-  "number": 10,
-  "title": "Key-Value Store",
-  "slug": "key-value-store",
+  "number": 18,
+  "title": "Content Delivery Networks",
+  "slug": "content-delivery-networks",
+  "summary": "Serving content from near the user.",
   "lessons": [
    {
-    "slug": "system-design-the-key-value-store",
-    "title": "System Design: The Key-Value Store"
+    "slug": "why-a-cdn",
+    "title": "Why a CDN"
    },
    {
-    "slug": "design-of-a-key-value-store",
-    "title": "Design of a Key-Value Store"
-   },
-   {
-    "slug": "ensure-scalability-and-replication",
-    "title": "Ensure Scalability and Replication"
-   },
-   {
-    "slug": "versioning-data-and-achieving-configurability",
-    "title": "Versioning Data and Achieving Configurability"
-   },
-   {
-    "slug": "enable-fault-tolerance-and-failure-detection",
-    "title": "Enable Fault Tolerance and Failure Detection"
-   }
-  ]
- },
- {
-  "number": 11,
-  "title": "Content Delivery Network (CDN)",
-  "slug": "content-delivery-network-cdn",
-  "lessons": [
-   {
-    "slug": "system-design-the-content-delivery-network-cdn",
-    "title": "System Design: The Content Delivery Network (CDN)"
-   },
-   {
-    "slug": "introduction-to-a-cdn",
-    "title": "Introduction to a CDN"
+    "slug": "push-vs-pull-cdns",
+    "title": "Push vs Pull CDNs"
    },
    {
     "slug": "design-of-a-cdn",
     "title": "Design of a CDN"
    },
    {
-    "slug": "in-depth-investigation-of-cdn-part-1",
-    "title": "In-Depth Investigation of CDN: Part 1"
+    "slug": "cache-invalidation-at-the-edge",
+    "title": "Cache Invalidation at the Edge"
    },
    {
-    "slug": "in-depth-investigation-of-cdn-part-2",
-    "title": "In-Depth Investigation of CDN: Part 2"
-   },
-   {
-    "slug": "evaluation-of-cdns-design",
-    "title": "Evaluation of CDN's Design"
+    "slug": "edge-compute",
+    "title": "Edge Compute"
    }
   ]
  },
  {
-  "number": 12,
-  "title": "Sequencer",
-  "slug": "sequencer",
+  "number": 19,
+  "title": "Caching",
+  "slug": "caching",
+  "summary": "Trading memory for speed, and the bugs that come with it.",
   "lessons": [
    {
-    "slug": "system-design-sequencer",
-    "title": "System Design: Sequencer"
+    "slug": "caching-101",
+    "title": "Caching 101"
+   },
+   {
+    "slug": "cache-aside-read-through-and-write-through",
+    "title": "Cache-Aside, Read-Through and Write-Through"
+   },
+   {
+    "slug": "write-back-and-write-around",
+    "title": "Write-Back and Write-Around"
+   },
+   {
+    "slug": "eviction-policies",
+    "title": "Eviction Policies"
+   },
+   {
+    "slug": "cache-invalidation",
+    "title": "Cache Invalidation"
+   },
+   {
+    "slug": "design-of-a-distributed-cache",
+    "title": "Design of a Distributed Cache"
+   },
+   {
+    "slug": "memcached-vs-redis",
+    "title": "Memcached vs Redis"
+   },
+   {
+    "slug": "cache-stampede-penetration-and-avalanche",
+    "title": "Cache Stampede, Penetration and Avalanche"
+   }
+  ]
+ },
+ {
+  "number": 20,
+  "title": "Key-Value Store",
+  "slug": "key-value-store",
+  "summary": "Designing a Dynamo-style store from first principles.",
+  "lessons": [
+   {
+    "slug": "requirements-of-a-key-value-store",
+    "title": "Requirements of a Key-Value Store"
+   },
+   {
+    "slug": "design-of-a-key-value-store",
+    "title": "Design of a Key-Value Store"
+   },
+   {
+    "slug": "scalability-and-replication",
+    "title": "Scalability and Replication"
+   },
+   {
+    "slug": "versioning-and-conflict-resolution",
+    "title": "Versioning and Conflict Resolution"
+   },
+   {
+    "slug": "failure-detection-and-recovery",
+    "title": "Failure Detection and Recovery"
+   }
+  ]
+ },
+ {
+  "number": 21,
+  "title": "Blob and Object Storage",
+  "slug": "blob-and-object-storage",
+  "summary": "Storing huge unstructured files durably and cheaply.",
+  "lessons": [
+   {
+    "slug": "requirements-of-a-blob-store",
+    "title": "Requirements of a Blob Store"
+   },
+   {
+    "slug": "design-of-a-blob-store",
+    "title": "Design of a Blob Store"
+   },
+   {
+    "slug": "durability-erasure-coding-and-tiering",
+    "title": "Durability, Erasure Coding and Tiering"
+   },
+   {
+    "slug": "evaluation-of-a-blob-store",
+    "title": "Evaluation of a Blob Store"
+   }
+  ]
+ },
+ {
+  "number": 22,
+  "title": "Messaging Queues",
+  "slug": "messaging-queues",
+  "summary": "Decoupling producers from consumers.",
+  "lessons": [
+   {
+    "slug": "why-queues",
+    "title": "Why Queues"
+   },
+   {
+    "slug": "requirements-of-a-distributed-messaging-queue",
+    "title": "Requirements of a Distributed Messaging Queue"
+   },
+   {
+    "slug": "design-of-a-distributed-messaging-queue",
+    "title": "Design of a Distributed Messaging Queue"
+   },
+   {
+    "slug": "delivery-guarantees-and-ordering",
+    "title": "Delivery Guarantees and Ordering"
+   },
+   {
+    "slug": "dead-letter-queues-retries-and-backpressure",
+    "title": "Dead-Letter Queues, Retries and Backpressure"
+   },
+   {
+    "slug": "evaluation-of-a-messaging-queue",
+    "title": "Evaluation of a Messaging Queue"
+   }
+  ]
+ },
+ {
+  "number": 23,
+  "title": "Pub-Sub and Event Streaming",
+  "slug": "pub-sub-and-event-streaming",
+  "summary": "Many consumers, replayable logs and Kafka-style design.",
+  "lessons": [
+   {
+    "slug": "introduction-to-pub-sub",
+    "title": "Introduction to Pub-Sub"
+   },
+   {
+    "slug": "design-of-a-pub-sub-system",
+    "title": "Design of a Pub-Sub System"
+   },
+   {
+    "slug": "logs-partitions-and-consumer-groups",
+    "title": "Logs, Partitions and Consumer Groups"
+   },
+   {
+    "slug": "event-streaming-vs-queues",
+    "title": "Event Streaming vs Queues"
+   }
+  ]
+ },
+ {
+  "number": 24,
+  "title": "Stream and Batch Processing",
+  "slug": "stream-and-batch-processing",
+  "summary": "Turning event firehoses and big datasets into answers.",
+  "lessons": [
+   {
+    "slug": "batch-processing-and-mapreduce",
+    "title": "Batch Processing and MapReduce"
+   },
+   {
+    "slug": "stream-processing",
+    "title": "Stream Processing"
+   },
+   {
+    "slug": "windowing-and-late-data",
+    "title": "Windowing and Late Data"
+   },
+   {
+    "slug": "lambda-and-kappa-architectures",
+    "title": "Lambda and Kappa Architectures"
+   },
+   {
+    "slug": "data-lakes-and-warehouses",
+    "title": "Data Lakes and Warehouses"
+   }
+  ]
+ },
+ {
+  "number": 25,
+  "title": "Rate Limiter",
+  "slug": "rate-limiter",
+  "summary": "Protecting a service from too much traffic.",
+  "lessons": [
+   {
+    "slug": "requirements-of-a-rate-limiter",
+    "title": "Requirements of a Rate Limiter"
+   },
+   {
+    "slug": "rate-limiting-algorithms",
+    "title": "Rate-Limiting Algorithms"
+   },
+   {
+    "slug": "design-of-a-distributed-rate-limiter",
+    "title": "Design of a Distributed Rate Limiter"
+   },
+   {
+    "slug": "evaluation-of-a-rate-limiter",
+    "title": "Evaluation of a Rate Limiter"
+   }
+  ]
+ },
+ {
+  "number": 26,
+  "title": "Unique ID Generation (Sequencer)",
+  "slug": "unique-id-generation-sequencer",
+  "summary": "Producing unique, sortable identifiers at scale.",
+  "lessons": [
+   {
+    "slug": "why-unique-ids-are-hard",
+    "title": "Why Unique IDs Are Hard"
    },
    {
     "slug": "design-of-a-unique-id-generator",
@@ -260,205 +748,70 @@
   ]
  },
  {
-  "number": 13,
-  "title": "Distributed Monitoring",
-  "slug": "distributed-monitoring",
+  "number": 27,
+  "title": "Distributed Task Scheduler",
+  "slug": "distributed-task-scheduler",
+  "summary": "Running the right job at the right time exactly once.",
   "lessons": [
    {
-    "slug": "system-design-distributed-monitoring",
-    "title": "System Design: Distributed Monitoring"
+    "slug": "requirements-of-a-task-scheduler",
+    "title": "Requirements of a Task Scheduler"
    },
    {
-    "slug": "introduction-to-distributed-monitoring",
-    "title": "Introduction to Distributed Monitoring"
+    "slug": "design-of-a-distributed-task-scheduler",
+    "title": "Design of a Distributed Task Scheduler"
    },
    {
-    "slug": "prerequisites-of-a-monitoring-system",
-    "title": "Prerequisites of a Monitoring System"
+    "slug": "failures-retries-and-idempotent-jobs",
+    "title": "Failures, Retries and Idempotent Jobs"
+   },
+   {
+    "slug": "evaluation-of-a-task-scheduler",
+    "title": "Evaluation of a Task Scheduler"
    }
   ]
  },
  {
-  "number": 14,
-  "title": "Monitor Server-Side Errors",
-  "slug": "monitor-server-side-errors",
+  "number": 28,
+  "title": "Counting at Scale",
+  "slug": "counting-at-scale",
+  "summary": "Sharded counters and probabilistic data structures.",
   "lessons": [
    {
-    "slug": "design-of-a-monitoring-system",
-    "title": "Design of a Monitoring System"
+    "slug": "the-problem-with-hot-counters",
+    "title": "The Problem with Hot Counters"
    },
    {
-    "slug": "detailed-design-of-a-monitoring-system",
-    "title": "Detailed Design of a Monitoring System"
+    "slug": "design-of-sharded-counters",
+    "title": "Design of Sharded Counters"
    },
    {
-    "slug": "visualize-data-in-a-monitoring-system",
-    "title": "Visualize Data in a Monitoring System"
+    "slug": "hyperloglog",
+    "title": "HyperLogLog"
+   },
+   {
+    "slug": "count-min-sketch",
+    "title": "Count-Min Sketch"
+   },
+   {
+    "slug": "top-k-and-heavy-hitters",
+    "title": "Top-K and Heavy Hitters"
    }
   ]
  },
  {
-  "number": 15,
-  "title": "Monitor Client-Side Errors",
-  "slug": "monitor-client-side-errors",
-  "lessons": [
-   {
-    "slug": "focus-on-client-side-errors-in-a-monitoring-system",
-    "title": "Focus on Client-Side Errors in a Monitoring System"
-   },
-   {
-    "slug": "design-of-a-client-side-monitoring-system",
-    "title": "Design of a Client-Side Monitoring System"
-   }
-  ]
- },
- {
-  "number": 16,
-  "title": "Distributed Cache",
-  "slug": "distributed-cache",
-  "lessons": [
-   {
-    "slug": "system-design-the-distributed-cache",
-    "title": "System Design: The Distributed Cache"
-   },
-   {
-    "slug": "background-of-distributed-cache",
-    "title": "Background of Distributed Cache"
-   },
-   {
-    "slug": "high-level-design-of-a-distributed-cache",
-    "title": "High-Level Design of a Distributed Cache"
-   },
-   {
-    "slug": "detailed-design-of-a-distributed-cache",
-    "title": "Detailed Design of a Distributed Cache"
-   },
-   {
-    "slug": "evaluation-of-a-distributed-caches-design",
-    "title": "Evaluation of a Distributed Cache&#x27;s Design"
-   },
-   {
-    "slug": "memcached-versus-redis",
-    "title": "Memcached versus Redis"
-   }
-  ]
- },
- {
-  "number": 17,
-  "title": "Distributed Messaging Queue",
-  "slug": "distributed-messaging-queue",
-  "lessons": [
-   {
-    "slug": "system-design-the-distributed-messaging-queue",
-    "title": "System Design: The Distributed Messaging Queue"
-   },
-   {
-    "slug": "requirements-of-a-distributed-messaging-queues-design",
-    "title": "Requirements of a Distributed Messaging Queue's Design"
-   },
-   {
-    "slug": "considerations-of-a-distributed-messaging-queues-design",
-    "title": "Considerations of a Distributed Messaging Queue's Design"
-   },
-   {
-    "slug": "design-of-a-distributed-messaging-queue-part-1",
-    "title": "Design of a Distributed Messaging Queue: Part 1"
-   },
-   {
-    "slug": "design-of-a-distributed-messaging-queue-part-2",
-    "title": "Design of a Distributed Messaging Queue: Part 2"
-   },
-   {
-    "slug": "evaluation-of-a-distributed-messaging-queues-design",
-    "title": "Evaluation of a Distributed Messaging Queue's Design"
-   }
-  ]
- },
- {
-  "number": 18,
-  "title": "Pub-Sub",
-  "slug": "pub-sub",
-  "lessons": [
-   {
-    "slug": "system-design-the-pub-sub-abstraction",
-    "title": "System Design: The Pub-Sub Abstraction"
-   },
-   {
-    "slug": "introduction-to-pub-sub",
-    "title": "Introduction to Pub-Sub"
-   },
-   {
-    "slug": "design-of-a-pub-sub-system",
-    "title": "Design of a Pub-Sub System"
-   }
-  ]
- },
- {
-  "number": 19,
-  "title": "Rate Limiter",
-  "slug": "rate-limiter",
-  "lessons": [
-   {
-    "slug": "system-design-the-rate-limiter",
-    "title": "System Design: The Rate Limiter"
-   },
-   {
-    "slug": "requirements-of-a-rate-limiters-design",
-    "title": "Requirements of a Rate Limiter's Design"
-   },
-   {
-    "slug": "design-of-a-rate-limiter",
-    "title": "Design of a Rate Limiter"
-   },
-   {
-    "slug": "rate-limiter-algorithms",
-    "title": "Rate Limiter Algorithms"
-   }
-  ]
- },
- {
-  "number": 20,
-  "title": "Blob Store",
-  "slug": "blob-store",
-  "lessons": [
-   {
-    "slug": "system-design-a-blob-store",
-    "title": "System Design: A Blob Store"
-   },
-   {
-    "slug": "requirements-of-a-blob-stores-design",
-    "title": "Requirements of a Blob Store&#x27;s Design"
-   },
-   {
-    "slug": "design-of-a-blob-store",
-    "title": "Design of a Blob Store"
-   },
-   {
-    "slug": "design-considerations-of-a-blob-store",
-    "title": "Design Considerations of a Blob Store"
-   },
-   {
-    "slug": "evaluation-of-a-blob-stores-design",
-    "title": "Evaluation of a Blob Store&#x27;s Design"
-   }
-  ]
- },
- {
-  "number": 21,
+  "number": 29,
   "title": "Distributed Search",
   "slug": "distributed-search",
+  "summary": "Indexing and querying text across many machines.",
   "lessons": [
    {
-    "slug": "system-design-the-distributed-search",
-    "title": "System Design: The Distributed Search"
+    "slug": "requirements-of-a-search-system",
+    "title": "Requirements of a Search System"
    },
    {
-    "slug": "requirements-of-a-distributed-search-systems-design",
-    "title": "Requirements of a Distributed Search System&#x27;s Design"
-   },
-   {
-    "slug": "indexing-in-a-distributed-search",
-    "title": "Indexing in a Distributed Search"
+    "slug": "inverted-indexes",
+    "title": "Inverted Indexes"
    },
    {
     "slug": "design-of-a-distributed-search",
@@ -469,80 +822,236 @@
     "title": "Scaling Search and Indexing"
    },
    {
-    "slug": "evaluation-of-a-distributed-searchs-design",
-    "title": "Evaluation of a Distributed Search&#x27;s Design"
+    "slug": "ranking-and-relevance-basics",
+    "title": "Ranking and Relevance Basics"
    }
   ]
  },
  {
-  "number": 22,
-  "title": "Distributed Logging",
-  "slug": "distributed-logging",
+  "number": 30,
+  "title": "Geospatial Indexing",
+  "slug": "geospatial-indexing",
+  "summary": "Finding things near a point on Earth.",
   "lessons": [
    {
-    "slug": "system-design-distributed-logging",
-    "title": "System Design: Distributed Logging"
+    "slug": "why-location-queries-are-hard",
+    "title": "Why Location Queries Are Hard"
    },
    {
-    "slug": "introduction-to-distributed-logging",
-    "title": "Introduction to Distributed Logging"
+    "slug": "geohash",
+    "title": "Geohash"
+   },
+   {
+    "slug": "quadtrees",
+    "title": "Quadtrees"
+   },
+   {
+    "slug": "s2-and-h3-cells",
+    "title": "S2 and H3 Cells"
+   },
+   {
+    "slug": "choosing-a-spatial-index",
+    "title": "Choosing a Spatial Index"
+   }
+  ]
+ },
+ {
+  "number": 31,
+  "title": "Service Discovery and Configuration",
+  "slug": "service-discovery-and-configuration",
+  "summary": "How services find each other and share settings.",
+  "lessons": [
+   {
+    "slug": "service-discovery",
+    "title": "Service Discovery"
+   },
+   {
+    "slug": "client-side-vs-server-side-discovery",
+    "title": "Client-Side vs Server-Side Discovery"
+   },
+   {
+    "slug": "health-checks-and-heartbeats",
+    "title": "Health Checks and Heartbeats"
+   },
+   {
+    "slug": "distributed-configuration-and-feature-flags",
+    "title": "Distributed Configuration and Feature Flags"
+   }
+  ]
+ },
+ {
+  "number": 32,
+  "title": "Observability: Monitoring, Logging and Tracing",
+  "slug": "observability-monitoring-logging-and-tracing",
+  "summary": "Seeing inside a running distributed system.",
+  "lessons": [
+   {
+    "slug": "introduction-to-distributed-monitoring",
+    "title": "Introduction to Distributed Monitoring"
+   },
+   {
+    "slug": "metrics-logs-and-traces",
+    "title": "Metrics, Logs and Traces"
+   },
+   {
+    "slug": "design-of-a-monitoring-system",
+    "title": "Design of a Monitoring System"
    },
    {
     "slug": "design-of-a-distributed-logging-service",
     "title": "Design of a Distributed Logging Service"
+   },
+   {
+    "slug": "distributed-tracing",
+    "title": "Distributed Tracing"
+   },
+   {
+    "slug": "monitoring-client-side-errors",
+    "title": "Monitoring Client-Side Errors"
+   },
+   {
+    "slug": "alerting-without-noise",
+    "title": "Alerting Without Noise"
    }
   ]
  },
  {
-  "number": 23,
-  "title": "Distributed Task Scheduler",
-  "slug": "distributed-task-scheduler",
+  "number": 33,
+  "title": "Monoliths and Microservices",
+  "slug": "monoliths-and-microservices",
+  "summary": "Choosing service boundaries, and the cost of choosing wrong.",
   "lessons": [
    {
-    "slug": "system-design-the-distributed-task-scheduler",
-    "title": "System Design: The Distributed Task Scheduler"
+    "slug": "monolith-vs-microservices",
+    "title": "Monolith vs Microservices"
    },
    {
-    "slug": "requirements-of-a-distributed-task-schedulers-design",
-    "title": "Requirements of a Distributed Task Scheduler&#x27;s Design"
+    "slug": "service-boundaries-and-domain-driven-design",
+    "title": "Service Boundaries and Domain-Driven Design"
    },
    {
-    "slug": "design-of-a-distributed-task-scheduler",
-    "title": "Design of a Distributed Task Scheduler"
+    "slug": "communication-between-services",
+    "title": "Communication Between Services"
    },
    {
-    "slug": "design-considerations-of-a-distributed-task-scheduler",
-    "title": "Design Considerations of a Distributed Task Scheduler"
-   },
-   {
-    "slug": "evaluation-of-a-distributed-task-schedulers-design",
-    "title": "Evaluation of a Distributed Task Scheduler&#x27;s Design"
+    "slug": "the-service-mesh",
+    "title": "The Service Mesh"
    }
   ]
  },
  {
-  "number": 24,
-  "title": "Sharded Counters",
-  "slug": "sharded-counters",
+  "number": 34,
+  "title": "Event-Driven Architecture",
+  "slug": "event-driven-architecture",
+  "summary": "Systems that react to facts instead of calling each other.",
   "lessons": [
    {
-    "slug": "system-design-the-sharded-counters",
-    "title": "System Design: The Sharded Counters"
+    "slug": "event-driven-design",
+    "title": "Event-Driven Design"
    },
    {
-    "slug": "high-level-design-of-sharded-counters",
-    "title": "High-Level Design of Sharded Counters"
+    "slug": "cqrs",
+    "title": "CQRS"
    },
    {
-    "slug": "detailed-design-of-sharded-counters",
-    "title": "Detailed Design of Sharded Counters"
+    "slug": "event-sourcing",
+    "title": "Event Sourcing"
+   },
+   {
+    "slug": "choreography-vs-orchestration",
+    "title": "Choreography vs Orchestration"
    }
   ]
  },
  {
-  "number": 25,
+  "number": 35,
+  "title": "Resilience Patterns",
+  "slug": "resilience-patterns",
+  "summary": "Staying up when dependencies are down.",
+  "lessons": [
+   {
+    "slug": "timeouts-and-retries-with-backoff",
+    "title": "Timeouts and Retries with Backoff"
+   },
+   {
+    "slug": "circuit-breakers",
+    "title": "Circuit Breakers"
+   },
+   {
+    "slug": "bulkheads-and-isolation",
+    "title": "Bulkheads and Isolation"
+   },
+   {
+    "slug": "backpressure-and-load-shedding",
+    "title": "Backpressure and Load Shedding"
+   },
+   {
+    "slug": "graceful-degradation",
+    "title": "Graceful Degradation"
+   }
+  ]
+ },
+ {
+  "number": 36,
+  "title": "Security for System Designers",
+  "slug": "security-for-system-designers",
+  "summary": "The security questions every design should answer.",
+  "lessons": [
+   {
+    "slug": "authentication-and-authorization",
+    "title": "Authentication and Authorization"
+   },
+   {
+    "slug": "oauth-2-0-and-openid-connect",
+    "title": "OAuth 2.0 and OpenID Connect"
+   },
+   {
+    "slug": "sessions-cookies-and-jwts",
+    "title": "Sessions, Cookies and JWTs"
+   },
+   {
+    "slug": "encryption-in-transit-and-at-rest",
+    "title": "Encryption in Transit and at Rest"
+   },
+   {
+    "slug": "secrets-abuse-and-ddos-basics",
+    "title": "Secrets, Abuse and DDoS Basics"
+   }
+  ]
+ },
+ {
+  "number": 37,
+  "title": "Deployment, Operations and Disaster Recovery",
+  "slug": "deployment-operations-and-disaster-recovery",
+  "summary": "Shipping changes safely and recovering from disasters.",
+  "lessons": [
+   {
+    "slug": "rolling-blue-green-and-canary-releases",
+    "title": "Rolling, Blue-Green and Canary Releases"
+   },
+   {
+    "slug": "multi-region-architectures",
+    "title": "Multi-Region Architectures"
+   },
+   {
+    "slug": "backups-rpo-and-rto",
+    "title": "Backups, RPO and RTO"
+   },
+   {
+    "slug": "capacity-planning-and-autoscaling",
+    "title": "Capacity Planning and Autoscaling"
+   },
+   {
+    "slug": "infrastructure-as-code",
+    "title": "Infrastructure as Code"
+   }
+  ]
+ },
+ {
+  "number": 38,
   "title": "AI Building Blocks for System Design",
   "slug": "ai-building-blocks-for-system-design",
+  "summary": "Treating models as components with latency, cost and failure modes.",
   "lessons": [
    {
     "slug": "models-as-components-in-a-system",
@@ -550,11 +1059,11 @@
    },
    {
     "slug": "ranking-prediction-and-classification-pipelines",
-    "title": "Ranking, Prediction, and Classification Pipelines"
+    "title": "Ranking, Prediction and Classification Pipelines"
    },
    {
     "slug": "tokens-context-windows-and-generation",
-    "title": "Tokens, Context Windows, and Generation"
+    "title": "Tokens, Context Windows and Generation"
    },
    {
     "slug": "embeddings-and-retrieval",
@@ -575,607 +1084,754 @@
   ]
  },
  {
-  "number": 26,
-  "title": "Concluding the Building Blocks Discussion",
-  "slug": "concluding-the-building-blocks-discussion",
-  "lessons": [
-   {
-    "slug": "ai-evaluation-of-building-blocks-in-e-commerce-platform",
-    "title": "AI Evaluation of Building Blocks in E-Commerce Platform"
-   },
-   {
-    "slug": "ai-evaluation-of-building-blocks-in-online-education-system",
-    "title": "AI Evaluation of Building Blocks in Online Education System"
-   },
-   {
-    "slug": "wrapping-up-the-building-blocks-discussion",
-    "title": "Wrapping Up the Building Blocks Discussion"
-   },
-   {
-    "slug": "the-reshaded-approach-for-system-design",
-    "title": "The RESHADED Approach for System Design"
-   }
-  ]
- },
- {
-  "number": 27,
+  "number": 39,
   "title": "Design YouTube",
   "slug": "design-youtube",
+  "summary": "Video upload, processing and streaming at global scale.",
   "lessons": [
    {
-    "slug": "system-design-youtube",
-    "title": "System Design: YouTube"
+    "slug": "youtube-requirements-and-scope",
+    "title": "YouTube: Requirements and Scope"
    },
    {
-    "slug": "requirements-of-youtubes-design",
-    "title": "Requirements of YouTube&#x27;s Design"
+    "slug": "youtube-estimation",
+    "title": "YouTube: Estimation"
    },
    {
-    "slug": "design-of-youtube",
-    "title": "Design of YouTube"
+    "slug": "youtube-high-level-design",
+    "title": "YouTube: High-Level Design"
    },
    {
-    "slug": "ask-youtube-ai-powered-conversational-video-discovery",
-    "title": "Ask YouTube: AI-Powered Conversational Video Discovery"
+    "slug": "youtube-video-processing-pipeline",
+    "title": "YouTube: Video Processing Pipeline"
    },
    {
-    "slug": "evaluation-of-youtubes-design",
-    "title": "Evaluation of YouTube&#x27;s Design"
+    "slug": "youtube-deep-dive",
+    "title": "YouTube: Deep Dive"
    },
    {
-    "slug": "the-reality-is-more-complicated",
-    "title": "The Reality Is More Complicated"
-   }
-  ]
- },
- {
-  "number": 28,
-  "title": "Design Quora",
-  "slug": "design-quora",
-  "lessons": [
-   {
-    "slug": "system-design-quora",
-    "title": "System Design: Quora"
-   },
-   {
-    "slug": "requirements-of-quoras-design",
-    "title": "Requirements of Quora&#x27;s Design"
-   },
-   {
-    "slug": "initial-design-of-quora",
-    "title": "Initial Design of Quora"
-   },
-   {
-    "slug": "final-design-of-quora",
-    "title": "Final Design of Quora"
-   },
-   {
-    "slug": "evaluation-of-quoras-design",
-    "title": "Evaluation of Quora's Design"
-   }
-  ]
- },
- {
-  "number": 29,
-  "title": "Design Google Maps",
-  "slug": "design-google-maps",
-  "lessons": [
-   {
-    "slug": "system-design-google-maps",
-    "title": "System Design: Google Maps"
-   },
-   {
-    "slug": "requirements-of-google-maps-design",
-    "title": "Requirements of Google Maps Design"
-   },
-   {
-    "slug": "design-of-google-maps",
-    "title": "Design of Google Maps"
-   },
-   {
-    "slug": "challenges-of-google-maps-design",
-    "title": "Challenges of Google Maps&#x27; Design"
-   },
-   {
-    "slug": "detailed-design-of-google-maps",
-    "title": "Detailed Design of Google Maps"
-   },
-   {
-    "slug": "evaluation-of-google-maps-design",
-    "title": "Evaluation of Google Maps&#x27; Design"
-   }
-  ]
- },
- {
-  "number": 30,
-  "title": "Design a Proximity Service/Yelp",
-  "slug": "design-a-proximity-service-yelp",
-  "lessons": [
-   {
-    "slug": "system-design-yelp",
-    "title": "System Design: Yelp"
-   },
-   {
-    "slug": "requirements-of-yelps-design",
-    "title": "Requirements of Yelp's Design"
-   },
-   {
-    "slug": "design-of-yelp",
-    "title": "Design of Yelp"
-   },
-   {
-    "slug": "design-considerations-of-yelp",
-    "title": "Design Considerations of Yelp"
-   }
-  ]
- },
- {
-  "number": 31,
-  "title": "Design Uber",
-  "slug": "design-uber",
-  "lessons": [
-   {
-    "slug": "system-design-uber",
-    "title": "System Design: Uber"
-   },
-   {
-    "slug": "requirements-of-ubers-design",
-    "title": "Requirements of Uber's Design"
-   },
-   {
-    "slug": "high-level-design-of-uber",
-    "title": "High-level Design of Uber"
-   },
-   {
-    "slug": "detailed-design-of-uber",
-    "title": "Detailed Design of Uber"
-   },
-   {
-    "slug": "payment-service-and-fraud-detection-in-uber-design",
-    "title": "Payment Service and Fraud Detection in Uber Design"
-   },
-   {
-    "slug": "evaluation-of-ubers-design",
-    "title": "Evaluation of Uber's Design"
-   }
-  ]
- },
- {
-  "number": 32,
-  "title": "Design Twitter",
-  "slug": "design-twitter",
-  "lessons": [
-   {
-    "slug": "system-design-twitter",
-    "title": "System Design: Twitter"
-   },
-   {
-    "slug": "requirements-of-twitters-design",
-    "title": "Requirements of Twitter's Design"
-   },
-   {
-    "slug": "high-level-design-of-twitter",
-    "title": "High-level Design of Twitter"
-   },
-   {
-    "slug": "detailed-design-of-twitter",
-    "title": "Detailed Design of Twitter"
-   },
-   {
-    "slug": "client-side-load-balancer-for-twitter",
-    "title": "Client-side Load Balancer for Twitter"
-   }
-  ]
- },
- {
-  "number": 33,
-  "title": "Design Newsfeed System",
-  "slug": "design-newsfeed-system",
-  "lessons": [
-   {
-    "slug": "system-design-newsfeed-system",
-    "title": "System Design: Newsfeed System"
-   }
-  ]
- },
- {
-  "number": 34,
-  "title": "Design Instagram",
-  "slug": "design-instagram",
-  "lessons": [
-   {
-    "slug": "system-design-instagram",
-    "title": "System Design: Instagram"
-   },
-   {
-    "slug": "requirements-of-instagrams-design",
-    "title": "Requirements of Instagram's Design"
-   },
-   {
-    "slug": "design-of-instagram",
-    "title": "Design of Instagram"
-   },
-   {
-    "slug": "detailed-design-of-instagram",
-    "title": "Detailed Design of Instagram"
-   }
-  ]
- },
- {
-  "number": 35,
-  "title": "Design a URL Shortening Service/TinyURL",
-  "slug": "design-a-url-shortening-service-tinyurl",
-  "lessons": [
-   {
-    "slug": "system-design-tinyurl",
-    "title": "System Design: TinyURL"
-   }
-  ]
- },
- {
-  "number": 36,
-  "title": "Design a Web Crawler",
-  "slug": "design-a-web-crawler",
-  "lessons": [
-   {
-    "slug": "system-design-web-crawler",
-    "title": "System Design: Web Crawler"
-   }
-  ]
- },
- {
-  "number": 37,
-  "title": "Design WhatsApp",
-  "slug": "design-whatsapp",
-  "lessons": [
-   {
-    "slug": "system-design-whatsapp",
-    "title": "System Design: WhatsApp"
-   },
-   {
-    "slug": "requirements-of-whatsapps-design",
-    "title": "Requirements of WhatsApp's Design"
-   },
-   {
-    "slug": "high-level-design-of-whatsapp",
-    "title": "High-Level Design of WhatsApp"
-   },
-   {
-    "slug": "detailed-design-of-whatsapp",
-    "title": "Detailed Design of WhatsApp"
-   },
-   {
-    "slug": "evaluation-of-whatsapps-design",
-    "title": "Evaluation of WhatsApp's Design"
-   }
-  ]
- },
- {
-  "number": 38,
-  "title": "Design Typeahead Suggestion",
-  "slug": "design-typeahead-suggestion",
-  "lessons": [
-   {
-    "slug": "system-design-the-typeahead-suggestion-system",
-    "title": "System Design: The Typeahead Suggestion System"
-   },
-   {
-    "slug": "requirements-of-the-typeahead-suggestion-systems-design",
-    "title": "Requirements of the Typeahead Suggestion System's Design"
-   },
-   {
-    "slug": "high-level-design-of-the-typeahead-suggestion-system",
-    "title": "High-Level Design of the Typeahead Suggestion System"
-   },
-   {
-    "slug": "data-structure-for-storing-prefixes",
-    "title": "Data Structure for Storing Prefixes"
-   },
-   {
-    "slug": "detailed-design-of-the-typeahead-suggestion-system",
-    "title": "Detailed Design of the Typeahead Suggestion System"
-   },
-   {
-    "slug": "evaluation-of-the-typeahead-suggestion-systems-design",
-    "title": "Evaluation of the Typeahead Suggestion System's Design"
-   }
-  ]
- },
- {
-  "number": 39,
-  "title": "Design a Collaborative Document Editing Service/Google Docs",
-  "slug": "design-a-collaborative-document-editing-service-google-docs",
-  "lessons": [
-   {
-    "slug": "system-design-google-docs",
-    "title": "System Design: Google Docs"
-   },
-   {
-    "slug": "requirements-of-google-docs-design",
-    "title": "Requirements of Google Docs' Design"
-   },
-   {
-    "slug": "design-of-google-docs",
-    "title": "Design of Google Docs"
-   },
-   {
-    "slug": "concurrency-in-collaborative-editing",
-    "title": "Concurrency in Collaborative Editing"
-   },
-   {
-    "slug": "evaluation-of-google-docs-design",
-    "title": "Evaluation of Google Docs' Design"
+    "slug": "youtube-trade-offs-and-evaluation",
+    "title": "YouTube: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 40,
-  "title": "Design a Deployment System",
-  "slug": "design-a-deployment-system",
+  "title": "Design Quora",
+  "slug": "design-quora",
+  "summary": "Questions, answers, feeds and search.",
   "lessons": [
    {
-    "slug": "introduction-to-code-deployment-system",
-    "title": "Introduction to Code Deployment System"
+    "slug": "quora-requirements-and-scope",
+    "title": "Quora: Requirements and Scope"
    },
    {
-    "slug": "design-of-a-code-deployment-system",
-    "title": "Design of a Code Deployment System"
+    "slug": "quora-estimation",
+    "title": "Quora: Estimation"
+   },
+   {
+    "slug": "quora-high-level-design",
+    "title": "Quora: High-Level Design"
+   },
+   {
+    "slug": "quora-deep-dive",
+    "title": "Quora: Deep Dive"
+   },
+   {
+    "slug": "quora-trade-offs-and-evaluation",
+    "title": "Quora: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 41,
-  "title": "Design a Payment System",
-  "slug": "design-a-payment-system",
+  "title": "Design Google Maps",
+  "slug": "design-google-maps",
+  "summary": "Map tiles, routing and live traffic.",
   "lessons": [
    {
-    "slug": "introduction-to-the-payment-system",
-    "title": "Introduction to the Payment System"
+    "slug": "google-maps-requirements-and-scope",
+    "title": "Google Maps: Requirements and Scope"
    },
    {
-    "slug": "design-of-a-payment-system",
-    "title": "Design of a Payment System"
+    "slug": "google-maps-estimation",
+    "title": "Google Maps: Estimation"
+   },
+   {
+    "slug": "google-maps-high-level-design",
+    "title": "Google Maps: High-Level Design"
+   },
+   {
+    "slug": "google-maps-routing",
+    "title": "Google Maps: Routing"
+   },
+   {
+    "slug": "google-maps-deep-dive",
+    "title": "Google Maps: Deep Dive"
+   },
+   {
+    "slug": "google-maps-trade-offs-and-evaluation",
+    "title": "Google Maps: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 42,
-  "title": "Design a LeetCode System",
-  "slug": "design-a-leetcode-system",
+  "title": "Design a Proximity Service (Yelp)",
+  "slug": "design-a-proximity-service-yelp",
+  "summary": "Finding nearby places quickly.",
   "lessons": [
    {
-    "slug": "introduction-to-the-leetcode-system",
-    "title": "Introduction to the LeetCode System"
+    "slug": "proximity-service-requirements-and-scope",
+    "title": "Proximity Service: Requirements and Scope"
    },
    {
-    "slug": "design-of-the-leetcode-system",
-    "title": "Design of the LeetCode System"
+    "slug": "proximity-service-estimation",
+    "title": "Proximity Service: Estimation"
+   },
+   {
+    "slug": "proximity-service-high-level-design",
+    "title": "Proximity Service: High-Level Design"
+   },
+   {
+    "slug": "proximity-service-deep-dive",
+    "title": "Proximity Service: Deep Dive"
+   },
+   {
+    "slug": "proximity-service-trade-offs-and-evaluation",
+    "title": "Proximity Service: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 43,
-  "title": "Design Google Calendar",
-  "slug": "design-google-calendar",
+  "title": "Design Uber",
+  "slug": "design-uber",
+  "summary": "Matching riders and drivers in real time.",
   "lessons": [
    {
-    "slug": "system-design-google-calendar",
-    "title": "System Design: Google Calendar"
+    "slug": "uber-requirements-and-scope",
+    "title": "Uber: Requirements and Scope"
    },
    {
-    "slug": "design-of-google-calendar",
-    "title": "Design of Google Calendar"
+    "slug": "uber-estimation",
+    "title": "Uber: Estimation"
+   },
+   {
+    "slug": "uber-high-level-design",
+    "title": "Uber: High-Level Design"
+   },
+   {
+    "slug": "uber-location-tracking-and-matching",
+    "title": "Uber: Location Tracking and Matching"
+   },
+   {
+    "slug": "uber-deep-dive",
+    "title": "Uber: Deep Dive"
+   },
+   {
+    "slug": "uber-trade-offs-and-evaluation",
+    "title": "Uber: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 44,
-  "title": "Design Metrics Monitoring and Alerting Systems",
-  "slug": "design-metrics-monitoring-and-alerting-systems",
+  "title": "Design Twitter",
+  "slug": "design-twitter",
+  "summary": "Timelines, fan-out and trends.",
   "lessons": [
    {
-    "slug": "system-design-metrics-monitoring-and-alerting-system",
-    "title": "System Design: Metrics Monitoring and Alerting System"
+    "slug": "twitter-requirements-and-scope",
+    "title": "Twitter: Requirements and Scope"
    },
    {
-    "slug": "design-of-a-metrics-monitoring-and-alerting-system",
-    "title": "Design of a Metrics Monitoring and Alerting System"
+    "slug": "twitter-estimation",
+    "title": "Twitter: Estimation"
+   },
+   {
+    "slug": "twitter-high-level-design",
+    "title": "Twitter: High-Level Design"
+   },
+   {
+    "slug": "twitter-deep-dive",
+    "title": "Twitter: Deep Dive"
+   },
+   {
+    "slug": "twitter-trade-offs-and-evaluation",
+    "title": "Twitter: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 45,
-  "title": "Design a ChatGPT System",
-  "slug": "design-a-chatgpt-system",
+  "title": "Design a Newsfeed System",
+  "slug": "design-a-newsfeed-system",
+  "summary": "Ranking and assembling a personal feed.",
   "lessons": [
    {
-    "slug": "system-design-chatgpt-system",
-    "title": "System Design: ChatGPT System"
+    "slug": "newsfeed-requirements-and-scope",
+    "title": "Newsfeed: Requirements and Scope"
    },
    {
-    "slug": "design-of-a-chatgpt-system",
-    "title": "Design of a ChatGPT System"
+    "slug": "newsfeed-estimation",
+    "title": "Newsfeed: Estimation"
+   },
+   {
+    "slug": "newsfeed-high-level-design",
+    "title": "Newsfeed: High-Level Design"
+   },
+   {
+    "slug": "newsfeed-deep-dive",
+    "title": "Newsfeed: Deep Dive"
+   },
+   {
+    "slug": "newsfeed-trade-offs-and-evaluation",
+    "title": "Newsfeed: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 46,
-  "title": "Design a Data Infrastructure System",
-  "slug": "design-a-data-infrastructure-system",
+  "title": "Design Instagram",
+  "slug": "design-instagram",
+  "summary": "Photo sharing, feeds and stories.",
   "lessons": [
    {
-    "slug": "system-design-data-infrastructure-for-ai-ml-systems",
-    "title": "System Design: Data Infrastructure for AI/ML Systems"
+    "slug": "instagram-requirements-and-scope",
+    "title": "Instagram: Requirements and Scope"
    },
    {
-    "slug": "high-level-design-of-scalable-data-infrastructure-for-ai-ml",
-    "title": "High-Level Design of Scalable Data Infrastructure for AI/ML"
+    "slug": "instagram-estimation",
+    "title": "Instagram: Estimation"
    },
    {
-    "slug": "detailed-design-of-scalable-data-infrastructure-for-ai-ml",
-    "title": "Detailed Design of Scalable Data Infrastructure for AI/ML"
+    "slug": "instagram-high-level-design",
+    "title": "Instagram: High-Level Design"
+   },
+   {
+    "slug": "instagram-deep-dive",
+    "title": "Instagram: Deep Dive"
+   },
+   {
+    "slug": "instagram-trade-offs-and-evaluation",
+    "title": "Instagram: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 47,
-  "title": "LLM-Powered Customer Support Bot System Design",
-  "slug": "llm-powered-customer-support-bot-system-design",
+  "title": "Design a URL Shortener",
+  "slug": "design-a-url-shortener",
+  "summary": "Short links, redirects and analytics.",
   "lessons": [
    {
-    "slug": "system-design-llm-powered-customer-support-bot",
-    "title": "System Design: LLM-Powered Customer Support Bot"
+    "slug": "url-shortener-requirements-and-scope",
+    "title": "URL Shortener: Requirements and Scope"
    },
    {
-    "slug": "design-of-an-llm-powered-customer-support-bot",
-    "title": "Design of an LLM-Powered Customer Support Bot"
+    "slug": "url-shortener-estimation",
+    "title": "URL Shortener: Estimation"
+   },
+   {
+    "slug": "url-shortener-high-level-design",
+    "title": "URL Shortener: High-Level Design"
+   },
+   {
+    "slug": "url-shortener-deep-dive",
+    "title": "URL Shortener: Deep Dive"
+   },
+   {
+    "slug": "url-shortener-trade-offs-and-evaluation",
+    "title": "URL Shortener: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 48,
-  "title": "AI-Powered Code Assistant System Design",
-  "slug": "ai-powered-code-assistant-system-design",
+  "title": "Design a Web Crawler",
+  "slug": "design-a-web-crawler",
+  "summary": "Crawling the web politely and at scale.",
   "lessons": [
    {
-    "slug": "system-design-ai-powered-code-assistant",
-    "title": "System Design: AI-Powered Code Assistant"
+    "slug": "web-crawler-requirements-and-scope",
+    "title": "Web Crawler: Requirements and Scope"
    },
    {
-    "slug": "system-design-of-an-ai-powered-code-assistant",
-    "title": "System Design of an AI-Powered Code Assistant"
+    "slug": "web-crawler-estimation",
+    "title": "Web Crawler: Estimation"
+   },
+   {
+    "slug": "web-crawler-high-level-design",
+    "title": "Web Crawler: High-Level Design"
+   },
+   {
+    "slug": "web-crawler-deep-dive",
+    "title": "Web Crawler: Deep Dive"
+   },
+   {
+    "slug": "web-crawler-trade-offs-and-evaluation",
+    "title": "Web Crawler: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 49,
-  "title": "Lessons from System Failures",
-  "slug": "lessons-from-system-failures",
+  "title": "Design WhatsApp",
+  "slug": "design-whatsapp",
+  "summary": "Real-time messaging with delivery guarantees.",
   "lessons": [
    {
-    "slug": "lessons-from-system-failures",
-    "title": "Lessons from System Failures"
+    "slug": "whatsapp-requirements-and-scope",
+    "title": "WhatsApp: Requirements and Scope"
    },
    {
-    "slug": "facebook-whatsapp-instagram-oculus-outage",
-    "title": "Facebook, WhatsApp, Instagram, Oculus Outage"
+    "slug": "whatsapp-estimation",
+    "title": "WhatsApp: Estimation"
    },
    {
-    "slug": "aws-kinesis-outage-affecting-many-organizations",
-    "title": "AWS Kinesis Outage Affecting Many Organizations"
+    "slug": "whatsapp-high-level-design",
+    "title": "WhatsApp: High-Level Design"
    },
    {
-    "slug": "aws-wide-spread-outage",
-    "title": "AWS Wide Spread Outage"
+    "slug": "whatsapp-message-delivery-and-presence",
+    "title": "WhatsApp: Message Delivery and Presence"
+   },
+   {
+    "slug": "whatsapp-deep-dive",
+    "title": "WhatsApp: Deep Dive"
+   },
+   {
+    "slug": "whatsapp-trade-offs-and-evaluation",
+    "title": "WhatsApp: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 50,
-  "title": "Concluding Remarks",
-  "slug": "concluding-remarks",
+  "title": "Design Typeahead Suggestions",
+  "slug": "design-typeahead-suggestions",
+  "summary": "Autocomplete in milliseconds.",
   "lessons": [
    {
-    "slug": "conclusions",
-    "title": "Conclusions"
+    "slug": "typeahead-requirements-and-scope",
+    "title": "Typeahead: Requirements and Scope"
    },
    {
-    "slug": "resources-to-prepare-for-a-system-design-interview",
-    "title": "Resources to Prepare for a System Design Interview"
+    "slug": "typeahead-estimation",
+    "title": "Typeahead: Estimation"
+   },
+   {
+    "slug": "typeahead-high-level-design",
+    "title": "Typeahead: High-Level Design"
+   },
+   {
+    "slug": "typeahead-deep-dive",
+    "title": "Typeahead: Deep Dive"
+   },
+   {
+    "slug": "typeahead-trade-offs-and-evaluation",
+    "title": "Typeahead: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 51,
-  "title": "Free System Design Lessons",
-  "slug": "free-system-design-lessons",
+  "title": "Design Google Docs",
+  "slug": "design-google-docs",
+  "summary": "Real-time collaborative editing.",
   "lessons": [
    {
-    "slug": "the-all-in-one-system-design-master-template",
-    "title": "The All-in-One System Design Master Template"
+    "slug": "google-docs-requirements-and-scope",
+    "title": "Google Docs: Requirements and Scope"
    },
    {
-    "slug": "system-design-primer",
-    "title": "System Design Primer"
+    "slug": "google-docs-estimation",
+    "title": "Google Docs: Estimation"
    },
    {
-    "slug": "distributed-systems-considerations-and-trade-offs",
-    "title": "Distributed Systems Considerations and Trade-Offs"
+    "slug": "google-docs-high-level-design",
+    "title": "Google Docs: High-Level Design"
    },
    {
-    "slug": "key-concepts-to-prepare-for-the-system-design-interview",
-    "title": "Key Concepts to Prepare for the System Design Interview"
+    "slug": "google-docs-operational-transform-and-crdts",
+    "title": "Google Docs: Operational Transform and CRDTs"
    },
    {
-    "slug": "scalable-systems-101",
-    "title": "Scalable Systems 101"
+    "slug": "google-docs-deep-dive",
+    "title": "Google Docs: Deep Dive"
    },
    {
-    "slug": "best-practices-for-achieving-low-latency-in-system-design",
-    "title": "Best Practices for Achieving Low Latency in System Design"
-   },
-   {
-    "slug": "distributed-system-design-patterns",
-    "title": "Distributed System Design Patterns"
-   },
-   {
-    "slug": "system-analysis-vs-system-design",
-    "title": "System Analysis vs. System Design"
-   },
-   {
-    "slug": "api-design-interview-vs-system-design-interview",
-    "title": "API Design Interview vs. System Design Interview"
-   },
-   {
-    "slug": "5-system-design-fundamentals-for-technical-product-managers",
-    "title": "5 System Design Fundamentals for Technical Product Managers"
-   },
-   {
-    "slug": "neetcode-pro-does-it-hold-up-for-system-design-interviews",
-    "title": "NeetCode Pro: Does It Hold Up for System Design Interviews?"
-   },
-   {
-    "slug": "does-google-ask-system-design-interview-questions-for-l4",
-    "title": "Does Google Ask System Design Interview Questions for L4?"
-   },
-   {
-    "slug": "design-interview-guide-low-level-ood-to-advanced-system-design",
-    "title": "Design Interview Guide: Low-level OOD to Advanced System Design"
-   },
-   {
-    "slug": "system-design-interview-pdf",
-    "title": "System Design Interview PDF"
+    "slug": "google-docs-trade-offs-and-evaluation",
+    "title": "Google Docs: Trade-offs and Evaluation"
    }
   ]
  },
  {
   "number": 52,
-  "title": "System Design Case Studies",
-  "slug": "system-design-case-studies",
+  "title": "Design Dropbox",
+  "slug": "design-dropbox",
+  "summary": "File sync across devices.",
   "lessons": [
    {
-    "slug": "how-spotify-wrapped-scales-for-7m-users",
-    "title": "How Spotify Wrapped Scales for 7M Users"
+    "slug": "dropbox-requirements-and-scope",
+    "title": "Dropbox: Requirements and Scope"
    },
    {
-    "slug": "how-amazon-scales-for-prime-day",
-    "title": "How Amazon Scales for Prime Day"
+    "slug": "dropbox-estimation",
+    "title": "Dropbox: Estimation"
    },
    {
-    "slug": "6-tips-from-a-system-design-expert-how-twilio-builds-for-scale",
-    "title": "6 Tips from a System Design Expert: How Twilio Builds for Scale"
+    "slug": "dropbox-high-level-design",
+    "title": "Dropbox: High-Level Design"
    },
    {
-    "slug": "dropbox-system-design",
-    "title": "Dropbox System Design"
+    "slug": "dropbox-deep-dive",
+    "title": "Dropbox: Deep Dive"
    },
    {
-    "slug": "ticketmaster-system-design",
-    "title": "Ticketmaster System Design"
+    "slug": "dropbox-trade-offs-and-evaluation",
+    "title": "Dropbox: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 53,
+  "title": "Design a Ticket Booking System",
+  "slug": "design-a-ticket-booking-system",
+  "summary": "Handling contention for scarce seats.",
+  "lessons": [
+   {
+    "slug": "ticket-booking-requirements-and-scope",
+    "title": "Ticket Booking: Requirements and Scope"
    },
    {
-    "slug": "getting-ready-for-the-system-design-interview",
-    "title": "guide on preparation for a system design interview"
+    "slug": "ticket-booking-estimation",
+    "title": "Ticket Booking: Estimation"
+   },
+   {
+    "slug": "ticket-booking-high-level-design",
+    "title": "Ticket Booking: High-Level Design"
+   },
+   {
+    "slug": "ticket-booking-deep-dive",
+    "title": "Ticket Booking: Deep Dive"
+   },
+   {
+    "slug": "ticket-booking-trade-offs-and-evaluation",
+    "title": "Ticket Booking: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 54,
+  "title": "Design a Deployment System",
+  "slug": "design-a-deployment-system",
+  "summary": "Rolling code out to thousands of machines.",
+  "lessons": [
+   {
+    "slug": "deployment-system-requirements-and-scope",
+    "title": "Deployment System: Requirements and Scope"
+   },
+   {
+    "slug": "deployment-system-estimation",
+    "title": "Deployment System: Estimation"
+   },
+   {
+    "slug": "deployment-system-high-level-design",
+    "title": "Deployment System: High-Level Design"
+   },
+   {
+    "slug": "deployment-system-deep-dive",
+    "title": "Deployment System: Deep Dive"
+   },
+   {
+    "slug": "deployment-system-trade-offs-and-evaluation",
+    "title": "Deployment System: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 55,
+  "title": "Design a Payment System",
+  "slug": "design-a-payment-system",
+  "summary": "Moving money correctly.",
+  "lessons": [
+   {
+    "slug": "payment-system-requirements-and-scope",
+    "title": "Payment System: Requirements and Scope"
+   },
+   {
+    "slug": "payment-system-estimation",
+    "title": "Payment System: Estimation"
+   },
+   {
+    "slug": "payment-system-high-level-design",
+    "title": "Payment System: High-Level Design"
+   },
+   {
+    "slug": "payment-system-reconciliation",
+    "title": "Payment System: Reconciliation"
+   },
+   {
+    "slug": "payment-system-deep-dive",
+    "title": "Payment System: Deep Dive"
+   },
+   {
+    "slug": "payment-system-trade-offs-and-evaluation",
+    "title": "Payment System: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 56,
+  "title": "Design a Coding-Contest Platform (LeetCode)",
+  "slug": "design-a-coding-contest-platform-leetcode",
+  "summary": "Running untrusted code safely at scale.",
+  "lessons": [
+   {
+    "slug": "coding-contest-platform-requirements-and-scope",
+    "title": "Coding-Contest Platform: Requirements and Scope"
+   },
+   {
+    "slug": "coding-contest-platform-estimation",
+    "title": "Coding-Contest Platform: Estimation"
+   },
+   {
+    "slug": "coding-contest-platform-high-level-design",
+    "title": "Coding-Contest Platform: High-Level Design"
+   },
+   {
+    "slug": "coding-contest-platform-deep-dive",
+    "title": "Coding-Contest Platform: Deep Dive"
+   },
+   {
+    "slug": "coding-contest-platform-trade-offs-and-evaluation",
+    "title": "Coding-Contest Platform: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 57,
+  "title": "Design Google Calendar",
+  "slug": "design-google-calendar",
+  "summary": "Events, invites and reminders.",
+  "lessons": [
+   {
+    "slug": "google-calendar-requirements-and-scope",
+    "title": "Google Calendar: Requirements and Scope"
+   },
+   {
+    "slug": "google-calendar-estimation",
+    "title": "Google Calendar: Estimation"
+   },
+   {
+    "slug": "google-calendar-high-level-design",
+    "title": "Google Calendar: High-Level Design"
+   },
+   {
+    "slug": "google-calendar-deep-dive",
+    "title": "Google Calendar: Deep Dive"
+   },
+   {
+    "slug": "google-calendar-trade-offs-and-evaluation",
+    "title": "Google Calendar: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 58,
+  "title": "Design a Metrics and Alerting System",
+  "slug": "design-a-metrics-and-alerting-system",
+  "summary": "Collecting, storing and alerting on metrics.",
+  "lessons": [
+   {
+    "slug": "metrics-and-alerting-requirements-and-scope",
+    "title": "Metrics and Alerting: Requirements and Scope"
+   },
+   {
+    "slug": "metrics-and-alerting-estimation",
+    "title": "Metrics and Alerting: Estimation"
+   },
+   {
+    "slug": "metrics-and-alerting-high-level-design",
+    "title": "Metrics and Alerting: High-Level Design"
+   },
+   {
+    "slug": "metrics-and-alerting-deep-dive",
+    "title": "Metrics and Alerting: Deep Dive"
+   },
+   {
+    "slug": "metrics-and-alerting-trade-offs-and-evaluation",
+    "title": "Metrics and Alerting: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 59,
+  "title": "Design a ChatGPT-Style System",
+  "slug": "design-a-chatgpt-style-system",
+  "summary": "Serving large language models to millions.",
+  "lessons": [
+   {
+    "slug": "chatgpt-system-requirements-and-scope",
+    "title": "ChatGPT System: Requirements and Scope"
+   },
+   {
+    "slug": "chatgpt-system-estimation",
+    "title": "ChatGPT System: Estimation"
+   },
+   {
+    "slug": "chatgpt-system-high-level-design",
+    "title": "ChatGPT System: High-Level Design"
+   },
+   {
+    "slug": "chatgpt-system-deep-dive",
+    "title": "ChatGPT System: Deep Dive"
+   },
+   {
+    "slug": "chatgpt-system-trade-offs-and-evaluation",
+    "title": "ChatGPT System: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 60,
+  "title": "Design a Data Infrastructure System",
+  "slug": "design-a-data-infrastructure-system",
+  "summary": "Pipelines from raw events to analytics.",
+  "lessons": [
+   {
+    "slug": "data-infrastructure-requirements-and-scope",
+    "title": "Data Infrastructure: Requirements and Scope"
+   },
+   {
+    "slug": "data-infrastructure-estimation",
+    "title": "Data Infrastructure: Estimation"
+   },
+   {
+    "slug": "data-infrastructure-high-level-design",
+    "title": "Data Infrastructure: High-Level Design"
+   },
+   {
+    "slug": "data-infrastructure-deep-dive",
+    "title": "Data Infrastructure: Deep Dive"
+   },
+   {
+    "slug": "data-infrastructure-trade-offs-and-evaluation",
+    "title": "Data Infrastructure: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 61,
+  "title": "Design an LLM-Powered Support Bot",
+  "slug": "design-an-llm-powered-support-bot",
+  "summary": "Retrieval, guardrails and escalation.",
+  "lessons": [
+   {
+    "slug": "support-bot-requirements-and-scope",
+    "title": "Support Bot: Requirements and Scope"
+   },
+   {
+    "slug": "support-bot-estimation",
+    "title": "Support Bot: Estimation"
+   },
+   {
+    "slug": "support-bot-high-level-design",
+    "title": "Support Bot: High-Level Design"
+   },
+   {
+    "slug": "support-bot-deep-dive",
+    "title": "Support Bot: Deep Dive"
+   },
+   {
+    "slug": "support-bot-trade-offs-and-evaluation",
+    "title": "Support Bot: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 62,
+  "title": "Design an AI Code Assistant",
+  "slug": "design-an-ai-code-assistant",
+  "summary": "Low-latency completions with context.",
+  "lessons": [
+   {
+    "slug": "code-assistant-requirements-and-scope",
+    "title": "Code Assistant: Requirements and Scope"
+   },
+   {
+    "slug": "code-assistant-estimation",
+    "title": "Code Assistant: Estimation"
+   },
+   {
+    "slug": "code-assistant-high-level-design",
+    "title": "Code Assistant: High-Level Design"
+   },
+   {
+    "slug": "code-assistant-deep-dive",
+    "title": "Code Assistant: Deep Dive"
+   },
+   {
+    "slug": "code-assistant-trade-offs-and-evaluation",
+    "title": "Code Assistant: Trade-offs and Evaluation"
+   }
+  ]
+ },
+ {
+  "number": 63,
+  "title": "Lessons from Real System Failures",
+  "slug": "lessons-from-real-system-failures",
+  "summary": "What famous outages teach about design.",
+  "lessons": [
+   {
+    "slug": "anatomy-of-an-outage",
+    "title": "Anatomy of an Outage"
+   },
+   {
+    "slug": "cascading-failures",
+    "title": "Cascading Failures"
+   },
+   {
+    "slug": "configuration-and-deployment-failures",
+    "title": "Configuration and Deployment Failures"
+   },
+   {
+    "slug": "data-loss-and-corruption-stories",
+    "title": "Data Loss and Corruption Stories"
+   }
+  ]
+ },
+ {
+  "number": 64,
+  "title": "The System Design Interview Playbook",
+  "slug": "the-system-design-interview-playbook",
+  "summary": "A practical guide to the interview itself.",
+  "lessons": [
+   {
+    "slug": "how-the-interview-is-scored",
+    "title": "How the Interview Is Scored"
+   },
+   {
+    "slug": "structuring-your-45-minutes",
+    "title": "Structuring Your 45 Minutes"
+   },
+   {
+    "slug": "communicating-trade-offs",
+    "title": "Communicating Trade-offs"
+   },
+   {
+    "slug": "handling-follow-ups-and-curveballs",
+    "title": "Handling Follow-Ups and Curveballs"
+   },
+   {
+    "slug": "common-mistakes-and-how-to-avoid-them",
+    "title": "Common Mistakes and How to Avoid Them"
+   },
+   {
+    "slug": "a-study-plan",
+    "title": "A Study Plan"
    }
   ]
  }
