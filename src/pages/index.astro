@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCourses, withBase, readingOrder } from '../lib/courses';
+const courses = await getCourses();
+const live = courses[0];
+const blocksStage = live.stages.find((s) => s.title === 'Building blocks');
+const blocks = live.chapters.filter((c) => blocksStage?.chapters.includes(c.number) && c.number >= 7).slice(0, 6);
+const latest = readingOrder(live).slice(0, 5);
+const soon = Math.max(0, 3 - courses.length);
+---
+<Base title="archi.notes — engineering notes, drawn clearly" description="Illustrated courses in plain language. First up: System Design.">
+  <main class="wrap">
+    <header class="hero">
+      <div style="flex: 1 1 480px; min-width: 0">
+        <span class="pill">// course 01 · system design is live</span>
+        <h1 class="display">Engineering notes, <em>drawn clearly</em>.</h1>
+        <p class="lead">Illustrated courses in plain language. First up: System Design — from DNS and load balancers to designing YouTube, Uber and WhatsApp.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <a class="btn btn-primary" href={live.url}>Start System Design →</a>
+          <a class="btn btn-ghost" href={withBase('/courses/')}>All courses</a>
+        </div>
+      </div>
+      <div class="hero-card" role="img" aria-label="A request goes from client to DNS to load balancer to app servers to cache to database">
+        <div class="fig">fig. 1 — a request's journey</div>
+        <div class="dg" style="margin:0;border:0;padding:0;background:none">
+          <div class="dg-flow" style="justify-content:flex-start">
+            <div class="dg-node dg-role-client" style="min-width:0"><span class="dg-text"><b>Client</b></span></div><span aria-hidden="true" style="color:#475569">→</span>
+            <div class="dg-node dg-role-network" style="min-width:0"><span class="dg-text"><b>DNS</b></span></div><span aria-hidden="true" style="color:#475569">→</span>
+            <div class="dg-node dg-role-traffic" style="min-width:0"><span class="dg-text"><b>Load balancer</b></span></div>
+          </div>
+          <div class="dg-flow" style="justify-content:flex-start;margin-top:12px;padding-left:36px">
+            <span aria-hidden="true" style="color:#475569">↳</span>
+            <div class="dg-node dg-role-compute" style="min-width:0"><span class="dg-text"><b>App servers ×3</b></span></div><span aria-hidden="true" style="color:#475569">→</span>
+            <div class="dg-node dg-role-cache" style="min-width:0"><span class="dg-text"><b>Cache</b></span></div><span aria-hidden="true" style="color:#475569">→</span>
+            <div class="dg-node dg-role-storage" style="min-width:0"><span class="dg-text"><b>Database</b></span></div>
+          </div>
+        </div>
+        <div class="stats">
+          <span><b>{live.chapters.length}</b> modules</span>
+          <span><b>{live.totalLessons}</b> lessons</span>
+          <span><b>{live.publishedLessons}</b> notes live</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-head"><h2>Courses</h2><a href={withBase('/courses/')}>Library →</a></div>
+      <div class="grid">
+        {courses.map((c) => (
+          <a class="card live" href={c.url}>
+            <div class="eyebrow"><span>COURSE {String(c.number).padStart(2, '0')} · LIVE</span></div>
+            <h3>{c.title}</h3>
+            <p>{c.chapters.length} modules · {c.totalLessons} lessons · {c.publishedLessons} notes live</p>
+            <div class="meter"><i style={`width:${Math.max(3, Math.round((c.publishedLessons / Math.max(1, c.totalLessons)) * 100))}%`}></i></div>
+          </a>
+        ))}
+        {Array.from({ length: soon }).map((_, i) => (
+          <div class="card soon">
+            <div class="eyebrow"><span>COURSE {String(courses.length + i + 1).padStart(2, '0')} · COMING SOON</span></div>
+            <h3>[Next course]</h3>
+            <p>Add a folder of .md files under <code>src/content/courses/</code> — it shows up here.</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>System Design · roadmap</h2>
+      <p class="sub">Five stages. Each one leans on the stage before it.</p>
+      <div class="grid grid-sm">
+        {live.stages.map((s, i) => (
+          <div class="card stage">
+            <div class="eyebrow"><span>{String(i + 1).padStart(2, '0')}</span></div>
+            <h3>{s.title}</h3>
+            <p>{s.blurb}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Building blocks</h2><a href={live.url}>Full outline →</a></div>
+      <div class="grid">
+        {blocks.map((c) => (
+          <a class="card" href={c.lessons.find((l) => l.published)?.url ?? live.url}>
+            <div class="eyebrow"><span>MODULE {c.number}</span><span class="r">{c.publishedCount}/{c.lessons.length} notes</span></div>
+            <h3>{c.title}</h3>
+            <p>{c.lessons.slice(0, 3).map((l) => l.title).join(' · ')}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {latest.length > 0 && (
+      <section class="section latest">
+        <h2 style="margin-bottom:20px">Latest notes</h2>
+        {latest.map((l) => (<a href={l.url}><span>{l.title}</span><span>{l.chapter.title}</span></a>))}
+      </section>
+    )}
+
+    <footer class="site-footer"><span>archi.notes — courses by mannamsaianitha</span><span class="mono">Markdown-powered · Astro + React</span></footer>
+  </main>
+</Base>

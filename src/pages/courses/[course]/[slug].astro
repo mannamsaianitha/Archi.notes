@@ -1,0 +1,52 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Sidebar from '../../../components/Sidebar';
+import Toc from '../../../components/Toc';
+import { getCourse, getCourses, readingOrder, withBase } from '../../../lib/courses';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('lessons');
+  return entries.map((entry) => {
+    const [course, slug] = entry.id.split('/');
+    return { params: { course, slug }, props: { entry } };
+  });
+}
+const { entry } = Astro.props;
+const { course: courseId, slug } = Astro.params;
+const course = (await getCourse(courseId!))!;
+const { Content, headings } = await render(entry);
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const chapter = course.chapters.find((c) => c.lessons.some((l) => l.slug === slug));
+const order = readingOrder(course);
+const at = order.findIndex((l) => l.slug === slug);
+const prev = order[at - 1];
+const next = order[at + 1];
+const d = entry.data;
+---
+<Base title={`${d.title} — ${course.title} · archi.notes`} description={d.summary}>
+  <div class="lesson-shell">
+    <Sidebar client:load courseTitle={course.title} courseUrl={course.url} currentSlug={slug!}
+      chapters={course.chapters.map((c) => ({ number: c.number, title: c.title, lessons: c.lessons }))} />
+    <article class="lesson">
+      <div class="crumbs">
+        <a href={withBase('/courses/')}>Courses</a><span>/</span><a href={course.url}>{course.title}</a><span>/</span><span>{chapter?.title}</span><span>/</span><b>{d.title}</b>
+      </div>
+      <div class="chips">
+        <span class="chip accent">Module {chapter?.number}</span>
+        <span class="chip">{d.readTime} min read</span>
+        <span class="chip">{d.level}</span>
+        {d.tags.map((t) => <span class="chip">{t}</span>)}
+      </div>
+      <h1>{d.title}</h1>
+      <p class="summary">{d.summary}</p>
+      <div class="prose"><Content /></div>
+      <div class="pager">
+        {prev ? <a href={prev.url}><small>← Previous</small>{prev.title}</a> : <span style="flex:1 1 240px"></span>}
+        {next && <a class="next" href={next.url}><small>Next →</small>{next.title}</a>}
+      </div>
+      <footer class="site-footer"><span>archi.notes — courses by mannamsaianitha</span><span class="mono">Markdown-powered · Astro + React</span></footer>
+    </article>
+    <Toc client:visible headings={toc.map((h) => ({ depth: h.depth, slug: h.slug, text: h.text }))} />
+  </div>
+</Base>

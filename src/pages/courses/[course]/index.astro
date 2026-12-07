@@ -1,0 +1,34 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { getCourses, withBase } from '../../../lib/courses';
+export async function getStaticPaths() {
+  return (await getCourses()).map((c) => ({ params: { course: c.id }, props: { course: c } }));
+}
+const { course } = Astro.props;
+---
+<Base title={`${course.title} — archi.notes`} description={course.tagline}>
+  <main class="wrap">
+    <div class="crumbs"><a href={withBase('/courses/')}>Courses</a><span>/</span><b>{course.title}</b></div>
+    <header class="course-head" style="padding-top:20px">
+      <h1 class="display" style="font-size:48px;margin-top:8px">{course.title}</h1>
+      <p class="lead">{course.tagline}</p>
+      <div class="stats" style="border:0;margin:0;padding:0"><span><b>{course.chapters.length}</b> modules</span><span><b>{course.totalLessons}</b> lessons</span><span><b>{course.publishedLessons}</b> notes live</span></div>
+    </header>
+    <div style="padding-bottom:48px">
+      {course.stages.map((s) => (
+        <section class="section" style="padding-bottom:0">
+          <h2 style="font-size:22px">{s.title}</h2>
+          <p class="sub" style="margin-bottom:14px">{s.blurb}</p>
+          {course.chapters.filter((c) => s.chapters.includes(c.number)).map((c) => (
+            <div class="chapter">
+              <h3><span class="num">{String(c.number).padStart(2, '0')}</span>{c.title}</h3>
+              <ul>
+                {c.lessons.map((l) => (l.published ? <li><a href={l.url}>{l.title}</a></li> : <li class="soon">{l.title}</li>))}
+              </ul>
+            </div>
+          ))}
+        </section>
+      ))}
+    </div>
+  </main>
+</Base>

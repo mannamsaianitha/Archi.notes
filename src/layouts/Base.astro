@@ -1,0 +1,38 @@
+---
+import '../styles/global.css';
+import SearchBox from '../components/SearchBox';
+import { withBase } from '../lib/courses';
+interface Props { title: string; description?: string }
+const { title, description = 'Illustrated engineering notes, drawn clearly.' } = Astro.props;
+const here = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="dark" />
+    <title>{title}</title>
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="bar">
+        <a href={withBase('/')} class="logo">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><path d="M10 6.5h4a2 2 0 0 1 2 2V14"></path></svg>
+          archi<span>.notes</span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a class="link" href={withBase('/courses/')} aria-current={here.includes('/courses') && !here.includes('/courses/system-design') ? 'page' : undefined}>All courses</a>
+          <a class="link" href={withBase('/courses/system-design/')} aria-current={here.includes('/courses/system-design') ? 'page' : undefined}>System Design</a>
+          <SearchBox client:idle indexUrl={withBase('/search.json')} />
+        </nav>
+      </div>
+    </header>
+    <slot />
+  </body>
+</html>

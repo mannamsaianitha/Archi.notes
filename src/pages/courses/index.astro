@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCourses } from '../../lib/courses';
+const courses = await getCourses();
+---
+<Base title="All courses — archi.notes">
+  <main class="wrap">
+    <header class="course-head">
+      <span class="pill">// library</span>
+      <h1 class="display" style="font-size:44px">All courses</h1>
+    </header>
+    <div class="grid" style="padding-bottom:48px">
+      {courses.map((c) => (
+        <a class="card live" href={c.url}>
+          <div class="eyebrow"><span>COURSE {String(c.number).padStart(2, '0')}</span><span class="r">{c.publishedLessons}/{c.totalLessons} notes</span></div>
+          <h3>{c.title}</h3>
+          <p>{c.tagline}</p>
+          <div class="meter"><i style={`width:${Math.max(3, Math.round((c.publishedLessons / Math.max(1, c.totalLessons)) * 100))}%`}></i></div>
+        </a>
+      ))}
+    </div>
+  </main>
+</Base>
